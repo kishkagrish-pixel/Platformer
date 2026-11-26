@@ -1,0 +1,22 @@
+{
+  "name": "stickman-fight",
+  "private": true,
+  "version": "0.1.0",
+  "description": "2D-файтинг со стикменами на Phaser 3 + Vite + pixelfx (мобильный landscape)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "phaser": "^3.90.0",
+    "pixelfx": "github:patch-gg/pixelfx"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "vite": "^7.0.0"
+  }
+}

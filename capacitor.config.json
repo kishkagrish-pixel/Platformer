@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.stickmanfight",
+  "appName": "Stickman Fight",
+  "webDir": "dist",
+  "backgroundColor": "#0b0d14"
+}
